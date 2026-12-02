@@ -57,6 +57,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Excalidraw](https://excalidraw.com/) - Virtual whiteboard for sketch-style diagrams and collaboration. `open-source`
 - [tldraw](https://www.tldraw.com/) - Whiteboard and drawing app built for the web. `open-source`
 - [Kapwing](https://www.kapwing.com/tools) - Collection of browser-based media editing tools for creators.
+- [Free Image Merger](https://freeimagemerger.com/) - Combine images into a side-by-side strip, vertical stack or grid locally in the browser and export the result. `local-first`
 - [EzGIF](https://ezgif.com/) - Long-running web toolkit for GIF editing, conversion, resizing, cropping, and optimization.
 
 ## Developer Utilities
