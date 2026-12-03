@@ -93,6 +93,7 @@ This repository is maintained as a practical discovery list, not a paid director
 
 ## Data, Security, and Diagnostics
 
+- [Catalog Relay](https://openotas.github.io/catalog-relay/) - Match supplier CSV rows to local product photos, review variant data, and export Shopify drafts. `local-first` `open-source`
 - [PageSpeed Insights](https://pagespeed.web.dev/) - Analyze web performance and Core Web Vitals.
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) - Web quality audits for performance, accessibility, SEO, and best practices. `open-source`
 - [SSL Labs SSL Test](https://www.ssllabs.com/ssltest/) - Deep TLS/SSL configuration analysis for public websites.
