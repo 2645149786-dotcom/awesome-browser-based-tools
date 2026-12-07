@@ -99,6 +99,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Security Headers](https://securityheaders.com/) - Check HTTP security headers for a website.
 - [DNS Checker](https://dnschecker.org/) - Global DNS propagation and lookup utility.
 - [Webhook.site](https://webhook.site/) - Inspect incoming webhooks, HTTP requests, and callbacks.
+- [Technolobia Bcrypt](https://technolobia-tools.pages.dev/bcrypt) - Generates and compares bcrypt password hashes in the browser with no signup. `security` `no-signup`
 
 ## Tool Directories and Discovery
 
