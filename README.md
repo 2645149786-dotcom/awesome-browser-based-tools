@@ -90,6 +90,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [StackEdit](https://stackedit.io/) - Browser-based Markdown editor with sync options. `open-source`
 - [Carbon](https://carbon.now.sh/) - Create and export beautiful code screenshots.
 - [Shields.io](https://shields.io/) - Generate badges for GitHub READMEs, docs, and project pages. `open-source`
+- [Doc Tool Shed](https://doctoolshed.com/) - Fill in browser templates for invoices, agreements, resumes, and letters, then export Word or PDF.
 
 ## Data, Security, and Diagnostics
 
